@@ -1,0 +1,128 @@
+#  Financial Transactions Analytics Dashboard | Power BI
+
+An interactive **Financial Transactions Analytics Dashboard** developed using **Microsoft Power BI** to analyze transaction performance, customer behavior, financial metrics, and transaction patterns.
+
+The dashboard transforms transactional data into an interactive business intelligence solution, enabling users to monitor key financial KPIs and explore customer and transaction-level trends.
+
+---
+
+##  Project Objective
+
+The objective of this project is to build a centralized analytics dashboard that helps answer important business questions:
+
+* How much total transaction value is generated?
+* How many transactions are processed?
+* What is the average transaction value?
+* How much is collected through fees and taxes?
+* Which transaction statuses contribute most to transaction value?
+* Which customer segments generate higher transaction volumes?
+* Which transaction types and merchant categories are most significant?
+* How do transactions vary across states, occupations, and customer demographics?
+
+---
+
+##  Tools & Technologies
+
+* **Power BI** — Dashboard development and visualization
+* **Power Query** — Data transformation and preparation
+* **DAX** — Measures and KPI calculations
+* **Data Modeling** — Relationships between transaction, customer, calendar, and metrics tables
+
+
+---
+
+##  Key KPIs
+
+The dashboard tracks important financial performance indicators, including:
+
+ **Total Transaction Amount**
+ **Total Transactions**
+ **Average Transaction Value**
+ **Total Fees**
+ **Total Tax**
+
+These KPIs provide a quick overview of overall transaction and financial performance.
+
+---
+
+##  Dashboard Pages
+
+### 1. Overview
+
+The **Overview** page provides a high-level summary of financial transaction performance.
+
+It includes analysis based on:
+
+* Transaction Status
+* Customer Segment
+* Transaction Type
+* Merchant Category
+* State
+* Customer Demographics
+* Financial KPIs
+
+Interactive slicers allow users to dynamically explore the dashboard.
+
+### 2. Transaction Details
+
+The **Transaction Details** page provides a more detailed view of individual transaction information and enables users to drill deeper into transaction-level data.
+
+---
+
+## Key Analysis Areas
+
+###  Transaction Analysis
+
+The dashboard analyzes:
+
+* Transaction status
+* Transaction type
+* Transaction date
+* Transaction amount
+* Transaction fees
+* Transaction tax
+* Total transaction count
+
+###  Customer Analysis
+
+Customer behavior is analyzed using:
+
+* Customer segment
+* State
+* Occupation
+* Gender
+* Customer name
+
+###  Merchant Analysis
+
+Transaction activity can be analyzed across different **merchant categories** to understand where transaction value and volume are concentrated.
+
+
+## Skills Demonstrated
+
+**Power BI**
+
+`Power Query` • `DAX` • `Data Modeling` • `Slicers` • `Interactive Visualizations` • `Dashboard Design`
+
+**Data Analytics**
+
+`Financial Analytics` • `Customer Analytics` • `Transaction Analysis` • `KPI Development` • `Business Intelligence`
+
+**Analytical Skills**
+
+`Data Transformation` • `Data Exploration` • `Trend Analysis` • `Business Insight Generation` • `Data Storytelling`
+
+##  Author
+
+### Nagendra
+
+**Aspiring Data Analyst | Power BI | SQL | Excel | Tableau | Python**
+Passionate about transforming raw data into meaningful insights and building interactive dashboards that support data-driven decision-making.
+
+
+##  Conclusion
+
+This project demonstrates the complete process of transforming financial transaction data into an interactive **Power BI Business Intelligence solution**.
+It showcases practical skills in **data preparation, data modeling, DAX, KPI development, customer analytics, financial analysis, and dashboard design**.
+
+
